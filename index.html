@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Darina Coffee</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f0f0f;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 30px;
+    background: black;
+}
+
+header img { width: 90px; }
+
+h1 { color: #d4a373; margin:10px 0; }
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.btn {
+    background: #d4a373;
+    padding: 12px 20px;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+    margin: 10px;
+}
+
+/* SECTION */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+    background: #1a1a1a;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* MAP */
+iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png">
+    <h1>Darina Coffee</h1>
+    <p>ዳሪና ኮፊ</p>
+</header>
+
+<section class="hero">
+    <h2>Enjoy the Best Coffee & Food ☕</h2>
+    <p>Located in Mexico, Addis Ababa</p>
+
+    <a href="tel:0938386001" class="btn">📞 Call Now</a>
+</section>
+
+<!-- DISCOUNT -->
+<section class="section" style="background:#d4a373; color:black;">
+    <h2>🎓 Student Discount</h2>
+    <p><strong>10% OFF</strong> for St. Mary School students</p>
+    <p>Show your ID and enjoy!</p>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+    <h2>About Us</h2>
+    <p>Darina Coffee is a cozy place where you can enjoy premium coffee, delicious shawarma, and fast food in a relaxing environment.</p>
+</section>
+
+<!-- MENU -->
+<section class="section">
+    <h2>Our Menu</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🌯 Shawarma</h3>
+            <p>Vegetable Shawarma</p>
+            <p>እርጥብ Shawarma</p>
+            <p>Mixed Shawarma</p>
+        </div>
+
+        <div class="card">
+            <h3>🍔 Fast Food</h3>
+            <p>Burger</p>
+            <p>Fries</p>
+            <p>Sandwiches</p>
+        </div>
+
+        <div class="card">
+            <h3>🍽 Special</h3>
+            <p>እርጥብ</p>
+            <p>በየአይነት</p>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="image1.jpg">
+        <img src="image2.jpg">
+        <img src="image3.jpg">
+    </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="section">
+    <h2>What Customers Say</h2>
+    <div class="testimonial">“Amazing shawarma and coffee!” ⭐⭐⭐⭐⭐</div>
+    <div class="testimonial">“Very nice place and friendly service.” ⭐⭐⭐⭐⭐</div>
+</section>
+
+<!-- LOCATION -->
+<section class="section">
+    <h2>Visit Us</h2>
+    <p>Mexico ሰንጋተራ 40/60 ኮንዶሚንየም block 1 , 1ኛ ፎቅ</p>
+
+    <iframe src="https://maps.google.com/maps?q=9.015070,38.747232&z=15&output=embed"></iframe>
+</section>
+
+<!-- CONTACT -->
+<section class="section">
+    <h2>Contact</h2>
+    <p>📞 093 838 6001</p>
+</section>
+
+<footer>
+    <p>© Darina Coffee</p>
+    <p>Made by Nebbedin Website Development</p>
+</footer>
+
+</body>
+</html>
